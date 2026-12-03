@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: cloudfront-action
+  description: "GitHub Action for deploying frontend applications to CloudFront."
+  annotations:
+    github.com/project-slug: SevenSenders/cloudfront-action
+    github.com/team-slug: SevenSenders/infrastructure
+  tags: [github-action, cloudfront, ci-cd]
+spec:
+  type: library
+  lifecycle: production
+  owner: infrastructure
+  system: Infrastructure
